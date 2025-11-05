@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kirish va Ro‘yxatdan o‘tish</title>
+  <link rel="stylesheet" href="./stayle.css">
+</head>
+<body>
+  <div class="container">
+    <button id="loginBtn">Kirish</button>
+    <button id="registerBtn">Ro‘yxatdan o‘tish</button>
+  </div>
+
+  <!-- Kirish modal -->
+  <div class="modal" id="loginModal">
+    <div class="modal-content">
+      <span class="close" id="closeLogin">&times;</span>
+      <h2>Kirish</h2>
+      <input type="text" placeholder="Foydalanuvchi nomi">
+      <input type="password" placeholder="Parol">
+      <button class="submit-btn">Kirish</button>
+    </div>
+  </div>
+
+  <!-- Ro‘yxatdan o‘tish modal -->
+  <div class="modal" id="registerModal">
+    <div class="modal-content">
+      <span class="close" id="closeRegister">&times;</span>
+      <h2>Ro‘yxatdan o‘tish</h2>
+      <input type="text" placeholder="Foydalanuvchi nomi">
+      <input type="email" placeholder="Email">
+      <input type="password" placeholder="Parol">
+      <button class="submit-btn">Ro‘yxatdan o‘tish</button>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
